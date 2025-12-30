@@ -1,0 +1,33 @@
+=== HOTEL BOOKING URLs TEST ===
+
+Hotel: Taj Mumbai Hotel
+Location: Colaba
+
+Generated URLs:
+====================================================================================================
+
+1. MakeMyTrip (₹9276)
+   URL: https://www.makemytrip.com/hotels/hotel-listing/?checkin=12202024&checkout=12232024&city=Mumbai&country=IN&searchText=Taj%20Mumbai%20Hotel&roomStayQualifier=2e0e
+   Contains "mumbai": YES ✓
+   Contains dates: YES ✓
+
+2. Goibibo (₹9476)
+   URL: https://www.goibibo.com/hotels/mumbai-hotels/?ci=20241220&co=20241223&cc=IN&roomGuest=2-0-0
+   Contains "mumbai": YES ✓
+   Contains dates: YES ✓
+
+3. OYO (₹9558)
+   URL: https://www.oyorooms.com/search/?location=Mumbai&checkin=2024-12-20&checkout=2024-12-23&guests=2&rooms=1
+   Contains "mumbai": YES ✓
+   Contains dates: YES ✓
+
+4. Agoda (₹9679)
+   URL: https://www.agoda.com/search?city=Mumbai&checkIn=2024-12-20&checkOut=2024-12-23&rooms=1&adults=2&children=0&searchText=Taj%20Mumbai%20Hotel
+   Contains "mumbai": YES ✓
+   Contains dates: YES ✓
+
+5. Booking.com (₹10514)
+   URL: https://www.booking.com/searchresults.html?ss=Taj+Mumbai+Hotel%2C+Mumbai%2C+India&checkin=2024-12-20&checkout=2024-12-23&group_adults=2&no_rooms=1&group_children=0
+   Contains "mumbai": YES ✓
+   Contains dates: YES ✓
+

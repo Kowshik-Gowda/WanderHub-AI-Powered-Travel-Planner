@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Test Chatbot Frontend</title>
+</head>
+
+<body>
+    <h1>Chatbot Test</h1>
+    <input type="text" id="message" placeholder="Type a message" value="hello">
+    <button onclick="sendMessage()">Send</button>
+    <div id="response"></div>
+
+    <script>
+        async function sendMessage() {
+            const message = document.getElementById('message').value;
+            const responseDiv = document.getElementById('response');
+
+            responseDiv.innerHTML = 'Sending...';
+
+            try {
+                const response = await fetch('http://localhost:5000/api/chatbot/message', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        message: message,
+                        conversationHistory: []
+                    })
+                });
+
+                const data = await response.json();
+
+                responseDiv.innerHTML = `
+                    <h3>Success: ${data.success}</h3>
+                    <p><strong>Response:</strong> ${data.response}</p>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                responseDiv.innerHTML = `
+                    <h3 style="color: red;">Error!</h3>
+                    <p>${error.message}</p>
+                    <pre>${error.stack}</pre>
+                `;
+                console.error('Error:', error);
+            }
+        }
+    </script>
+</body>
+
+</html>

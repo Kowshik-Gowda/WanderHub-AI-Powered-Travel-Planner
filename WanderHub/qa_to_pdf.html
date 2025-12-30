@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderHub - Project Q&A Guide</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: white;
+            padding: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 32px;
+            text-align: center;
+        }
+        
+        h2 {
+            color: #2980b9;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 24px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+            page-break-after: avoid;
+        }
+        
+        h3 {
+            color: #34495e;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            page-break-after: avoid;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            color: #e74c3c;
+        }
+        
+        pre {
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            overflow-x: auto;
+            border-radius: 5px;
+            page-break-inside: avoid;
+        }
+        
+        pre code {
+            background: transparent;
+            padding: 0;
+            color: #2c3e50;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .question {
+            background: #ecf0f1;
+            padding: 12px 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: #2c3e50;
+            page-break-inside: avoid;
+            page-break-after: avoid;
+        }
+        
+        .answer {
+            padding-left: 15px;
+            margin-bottom: 25px;
+            page-break-inside: avoid;
+        }
+        
+        .section-divider {
+            border-top: 2px solid #bdc3c7;
+            margin: 40px 0;
+            page-break-after: always;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #bdc3c7;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            
+            .no-print {
+                display: none;
+            }
+            
+            h2 {
+                page-break-before: always;
+            }
+            
+            h2:first-of-type {
+                page-break-before: avoid;
+            }
+        }
+        
+        .print-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+        
+        .print-button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button no-print" onclick="window.print()">📄 Print to PDF</button>
+    
+    <h1>WanderHub - Project Q&A Guide</h1>
+    
+    <h2>General Questions</h2>
+    
+    <div class="question">Q1: What is WanderHub?</div>
+    <div class="answer">
+        <p><strong>A:</strong> WanderHub is an AI-powered travel planning platform that automates trip planning using artificial intelligence and real-time data. It generates personalized day-by-day itineraries in minutes, integrating weather forecasts, attraction recommendations, and booking capabilities in one unified platform.</p>
+    </div>
+    
+    <div class="question">Q2: What problem does WanderHub solve?</div>
+    <div class="answer">
+        <p><strong>A:</strong> WanderHub addresses several key problems:</p>
+        <ul>
+            <li><strong>Time-consuming research:</strong> Travelers spend 3-5 hours planning trips across multiple websites</li>
+            <li><strong>Generic recommendations:</strong> Most platforms offer one-size-fits-all suggestions</li>
+            <li><strong>Lack of integration:</strong> Separate platforms for planning, hotels, and transport</li>
+            <li><strong>No personalization:</strong> Existing solutions don't consider budget, dietary preferences, or real-time weather</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q3: Who are your target users?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Our target users include:</p>
+        <ul>
+            <li>Solo travelers seeking personalized itineraries</li>
+            <li>Families planning vacations</li>
+            <li>Business travelers needing quick trip organization</li>
+            <li>Travel enthusiasts exploring new destinations</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q4: What makes WanderHub unique?</div>
+    <div class="answer">
+        <p><strong>A:</strong> WanderHub is unique because it:</p>
+        <ul>
+            <li>Uses dual AI systems (Groq + OpenAI) for intelligent itinerary generation</li>
+            <li>Integrates real-time weather data with packing suggestions</li>
+            <li>Filters restaurants based on dietary preferences (vegetarian/non-vegetarian)</li>
+            <li>Combines planning, booking, and assistance in one platform</li>
+            <li>Reduces planning time by 90% (from hours to minutes)</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Technical Architecture Questions</h2>
+    
+    <div class="question">Q5: What is your technology stack?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use the MERN stack:</p>
+        <ul>
+            <li><strong>Frontend:</strong> React.js (v18), Bootstrap 5, Axios, React Router</li>
+            <li><strong>Backend:</strong> Node.js (v18+), Express.js (v4)</li>
+            <li><strong>Database:</strong> MongoDB Atlas (cloud-hosted NoSQL)</li>
+            <li><strong>AI:</strong> Groq AI (Llama 3.3 70B), OpenAI GPT-4</li>
+            <li><strong>External APIs:</strong> Google Places, OpenWeather, Razorpay</li>
+            <li><strong>Authentication:</strong> JWT (JSON Web Tokens), bcrypt.js</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q6: Why did you choose the MERN stack?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We chose MERN because:</p>
+        <ul>
+            <li><strong>Modern and scalable:</strong> Industry-standard for full-stack development</li>
+            <li><strong>JavaScript everywhere:</strong> Single language for frontend and backend</li>
+            <li><strong>React:</strong> Component-based architecture for dynamic UIs</li>
+            <li><strong>Node.js:</strong> Non-blocking I/O for handling multiple API calls efficiently</li>
+            <li><strong>MongoDB:</strong> Flexible schema for storing varied itinerary data</li>
+            <li><strong>Large community:</strong> Extensive libraries and support</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q7: Explain your system architecture.</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use a three-tier architecture:</p>
+        
+        <p><strong>1. Presentation Layer (React Frontend):</strong></p>
+        <ul>
+            <li>User interface components (Trip Planner, Hotels, Transport, Chatbot)</li>
+            <li>Client-side routing and state management</li>
+        </ul>
+        
+        <p><strong>2. Business Logic Layer (Express Backend):</strong></p>
+        <ul>
+            <li>RESTful API endpoints</li>
+            <li>Service layer (groqService, weatherService, googlePlacesService)</li>
+            <li>JWT authentication middleware</li>
+            <li>Request validation and error handling</li>
+        </ul>
+        
+        <p><strong>3. Data Layer (MongoDB):</strong></p>
+        <ul>
+            <li>Collections: users, itineraries, bookings, sessions</li>
+            <li>Mongoose ODM for schema validation</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q8: How does data flow in your application?</div>
+    <div class="answer">
+        <p><strong>A:</strong> For itinerary generation:</p>
+        <ol>
+            <li>User submits form (destination, dates, preferences)</li>
+            <li>Frontend validates and sends POST request to <code>/api/generate-itinerary</code></li>
+            <li>Backend authenticates via JWT</li>
+            <li>Geocodes destination using Google Places API</li>
+            <li>Fetches weather forecast from OpenWeather API</li>
+            <li>Retrieves nearby attractions from Google Places API</li>
+            <li>Filters restaurants by dietary preference</li>
+            <li>Builds AI context and sends to Groq AI</li>
+            <li>AI returns JSON itinerary</li>
+            <li>Backend validates and compiles response</li>
+            <li>Frontend displays formatted itinerary</li>
+        </ol>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>AI & Algorithm Questions</h2>
+    
+    <div class="question">Q9: Which AI models do you use and why?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use two AI models:</p>
+        <ul>
+            <li><strong>Primary: Groq AI (Llama 3.3 70B)</strong> - Extremely fast inference (280 tokens/sec), cost-effective, excellent for structured JSON responses</li>
+            <li><strong>Fallback: OpenAI GPT-4</strong> - High-quality responses, reliable when Groq fails</li>
+        </ul>
+        <p>This dual approach ensures reliability and performance.</p>
+    </div>
+    
+    <div class="question">Q10: How does your AI itinerary generation algorithm work?</div>
+    <div class="answer">
+        <p><strong>A:</strong> The algorithm follows these steps:</p>
+        
+        <p><strong>INPUT:</strong></p>
+        <p>Destination, trip duration, budget, preferences, dietary needs, dates</p>
+        
+        <p><strong>PROCESS:</strong></p>
+        <ol>
+            <li>Geocode destination → coordinates</li>
+            <li>Fetch weather forecast → packing suggestions</li>
+            <li>Get nearby attractions (Google Places API)</li>
+            <li>Filter restaurants by dietary preference</li>
+            <li>Build comprehensive AI context</li>
+            <li>Generate itinerary (Groq AI → OpenAI fallback)</li>
+            <li>Parse and validate JSON response</li>
+        </ol>
+        
+        <p><strong>OUTPUT:</strong></p>
+        <ul>
+            <li>Day-by-day itinerary with timings</li>
+            <li>Activity recommendations with costs</li>
+            <li>Restaurant suggestions</li>
+            <li>Weather forecast and packing list</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q11: How do you handle AI failures?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We implement a robust fallback mechanism:</p>
+        <pre><code>Try OpenAI GPT-4
+  ↓ (if fails)
+Try Groq AI (Llama 3.3)
+  ↓ (if fails)
+Return Basic Fallback Itinerary</code></pre>
+        <p>We also validate JSON responses and have error handling at every step.</p>
+    </div>
+    
+    <div class="question">Q12: Explain your dietary filtering algorithm.</div>
+    <div class="answer">
+        <p><strong>A:</strong> The algorithm works as follows:</p>
+        <pre><code>IF preference = 'vegetarian':
+  - Filter restaurants with keywords: 'vegetarian', 'vegan', 'plant-based'
+  - Include cafes and bakeries
+  
+ELSE IF preference = 'non-vegetarian':
+  - Exclude purely vegetarian restaurants
+  - Include all other restaurants
+  
+ELSE (both):
+  - Return all restaurants without filtering</code></pre>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>API Integration Questions</h2>
+    
+    <div class="question">Q13: Which external APIs do you integrate?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We integrate five main APIs:</p>
+        <ol>
+            <li><strong>Google Places API</strong> - Geocoding, nearby attractions, restaurant search</li>
+            <li><strong>OpenWeather API</strong> - 5-day weather forecasts</li>
+            <li><strong>Groq AI API</strong> - Primary AI for itinerary generation</li>
+            <li><strong>OpenAI API</strong> - Fallback AI service</li>
+            <li><strong>Razorpay</strong> - Payment gateway for bookings</li>
+        </ol>
+    </div>
+    
+    <div class="question">Q14: How do you handle API rate limits and failures?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We implement several strategies:</p>
+        <ul>
+            <li><strong>Error handling:</strong> Try-catch blocks around all API calls</li>
+            <li><strong>Fallback mechanisms:</strong> Alternative AI services</li>
+            <li><strong>Timeout handling:</strong> Set reasonable timeouts for API requests</li>
+            <li><strong>Caching:</strong> Store frequently accessed data (future enhancement)</li>
+            <li><strong>User feedback:</strong> Clear error messages when APIs fail</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q15: How do you secure API keys?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use multiple security measures:</p>
+        <ul>
+            <li>Store all API keys in <code>.env</code> file (not committed to Git)</li>
+            <li>Use environment variables in production</li>
+            <li>Backend-only API calls (keys never exposed to frontend)</li>
+            <li><code>.gitignore</code> includes <code>.env</code> file</li>
+            <li>Different keys for development and production</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Database Questions</h2>
+    
+    <div class="question">Q16: Why did you choose MongoDB?</div>
+    <div class="answer">
+        <p><strong>A:</strong> MongoDB is ideal for WanderHub because:</p>
+        <ul>
+            <li><strong>Flexible schema:</strong> Itineraries have varying structures (different days, activities)</li>
+            <li><strong>JSON-like documents:</strong> Natural fit for JavaScript/Node.js</li>
+            <li><strong>Scalability:</strong> MongoDB Atlas provides cloud hosting and auto-scaling</li>
+            <li><strong>Fast queries:</strong> Efficient for reading itinerary data</li>
+            <li><strong>Easy integration:</strong> Mongoose ODM simplifies data modeling</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q17: What are your main database collections?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We have four main collections:</p>
+        <ol>
+            <li><strong>users:</strong> <code>{ email, password (hashed), name, preferences }</code></li>
+            <li><strong>itineraries:</strong> <code>{ userId, destination, days, activities, restaurants, weather }</code></li>
+            <li><strong>bookings:</strong> <code>{ userId, type (hotel/transport), details, paymentStatus }</code></li>
+            <li><strong>sessions:</strong> <code>{ userId, token, expiresAt }</code></li>
+        </ol>
+    </div>
+    
+    <div class="question">Q18: How do you ensure data security in the database?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Security measures include:</p>
+        <ul>
+            <li><strong>Password hashing:</strong> bcrypt with salt rounds</li>
+            <li><strong>JWT tokens:</strong> Stateless authentication</li>
+            <li><strong>MongoDB Atlas:</strong> Built-in encryption at rest</li>
+            <li><strong>HTTPS:</strong> Encrypted data in transit</li>
+            <li><strong>Access control:</strong> Role-based permissions</li>
+            <li><strong>Input validation:</strong> Mongoose schemas prevent injection</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Authentication & Security Questions</h2>
+    
+    <div class="question">Q19: How does your authentication system work?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use JWT (JSON Web Token) authentication:</p>
+        <ol>
+            <li>User registers/logs in with email and password</li>
+            <li>Backend verifies credentials</li>
+            <li>If valid, generates JWT token with user ID and expiration</li>
+            <li>Token sent to frontend, stored in localStorage</li>
+            <li>Frontend includes token in Authorization header for protected routes</li>
+            <li>Backend middleware verifies token on each request</li>
+            <li>Token expires after set duration (e.g., 24 hours)</li>
+        </ol>
+    </div>
+    
+    <div class="question">Q20: Why JWT over session-based authentication?</div>
+    <div class="answer">
+        <p><strong>A:</strong> JWT offers several advantages:</p>
+        <ul>
+            <li><strong>Stateless:</strong> No server-side session storage needed</li>
+            <li><strong>Scalable:</strong> Works well with horizontal scaling</li>
+            <li><strong>Cross-domain:</strong> Can be used across different domains</li>
+            <li><strong>Mobile-friendly:</strong> Easy to implement in mobile apps</li>
+            <li><strong>Self-contained:</strong> Token contains all user info</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q21: How do you protect against common security vulnerabilities?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We implement multiple protections:</p>
+        <ul>
+            <li><strong>SQL/NoSQL Injection:</strong> Mongoose schema validation, input sanitization</li>
+            <li><strong>XSS:</strong> React's built-in escaping, Content Security Policy</li>
+            <li><strong>CSRF:</strong> JWT in headers (not cookies)</li>
+            <li><strong>Password security:</strong> bcrypt hashing with salt</li>
+            <li><strong>HTTPS:</strong> Encrypted communication</li>
+            <li><strong>Environment variables:</strong> Sensitive data protection</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Frontend Questions</h2>
+    
+    <div class="question">Q22: Why did you choose React?</div>
+    <div class="answer">
+        <p><strong>A:</strong> React is ideal because:</p>
+        <ul>
+            <li><strong>Component-based:</strong> Reusable UI components (TripPlanner, Hotels, Chatbot)</li>
+            <li><strong>Virtual DOM:</strong> Fast rendering and updates</li>
+            <li><strong>React Hooks:</strong> Clean state management (useState, useEffect)</li>
+            <li><strong>Large ecosystem:</strong> Libraries for routing, HTTP, chatbot</li>
+            <li><strong>Developer experience:</strong> Hot reloading, debugging tools</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q23: How do you manage state in your React application?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use multiple state management approaches:</p>
+        <ul>
+            <li><strong>Local state:</strong> useState for component-specific data</li>
+            <li><strong>Context API:</strong> User authentication state (future enhancement)</li>
+            <li><strong>Props:</strong> Parent-to-child data passing</li>
+            <li><strong>localStorage:</strong> Persist JWT token and user preferences</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q24: How did you implement the chatbot?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use <code>react-simple-chatbot</code> library:</p>
+        <ul>
+            <li>Pre-defined conversation flows</li>
+            <li>Step-based navigation</li>
+            <li>Custom components for dynamic responses</li>
+            <li>Integration with backend for AI responses (future enhancement)</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Backend Questions</h2>
+    
+    <div class="question">Q25: Explain your API endpoint structure.</div>
+    <div class="answer">
+        <p><strong>A:</strong> Our main endpoints:</p>
+        <pre><code>Authentication:
+POST /api/auth/register - User registration
+POST /api/auth/login - User login
+GET  /api/auth/me - Get current user
+
+Itinerary:
+POST /api/generate-itinerary - Generate AI itinerary
+
+Weather:
+GET /api/weather?location=X - Get weather forecast
+
+Places:
+GET /api/places/search?location=X - Search attractions
+
+Hotels:
+GET /api/hotels/search - Search hotels
+POST /api/hotels/book - Book hotel
+
+Transport:
+GET /api/transport/search - Search transport
+POST /api/transport/book - Book transport</code></pre>
+    </div>
+    
+    <div class="question">Q26: How do you handle errors in your backend?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We implement comprehensive error handling:</p>
+        <ul>
+            <li>Try-catch blocks around async operations</li>
+            <li>Custom error middleware</li>
+            <li>Specific error messages for different scenarios</li>
+            <li>HTTP status codes (400, 401, 404, 500)</li>
+            <li>Logging errors for debugging</li>
+            <li>User-friendly error responses</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q27: How do you validate user input?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Multiple validation layers:</p>
+        <ul>
+            <li><strong>Frontend:</strong> Form validation (required fields, formats)</li>
+            <li><strong>Backend:</strong> Express middleware validation</li>
+            <li><strong>Database:</strong> Mongoose schema validation</li>
+            <li><strong>Sanitization:</strong> Remove harmful characters</li>
+            <li><strong>Type checking:</strong> Ensure correct data types</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Performance & Scalability Questions</h2>
+    
+    <div class="question">Q28: How scalable is your application?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Very scalable due to:</p>
+        <ul>
+            <li><strong>Stateless architecture:</strong> JWT allows horizontal scaling</li>
+            <li><strong>Cloud database:</strong> MongoDB Atlas auto-scales</li>
+            <li><strong>Non-blocking I/O:</strong> Node.js handles concurrent requests</li>
+            <li><strong>CDN potential:</strong> Static assets can be served via CDN</li>
+            <li><strong>Microservices-ready:</strong> Service layer can be split into microservices</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q29: How do you optimize performance?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Several optimization strategies:</p>
+        <ul>
+            <li><strong>Async/await:</strong> Non-blocking API calls</li>
+            <li><strong>Lazy loading:</strong> Load components on demand (future)</li>
+            <li><strong>Caching:</strong> Cache frequent API responses (future)</li>
+            <li><strong>Compression:</strong> Gzip responses</li>
+            <li><strong>Minification:</strong> Minified production builds</li>
+            <li><strong>Database indexing:</strong> Index frequently queried fields</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q30: What would you do to improve performance further?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Future optimizations:</p>
+        <ul>
+            <li>Implement Redis caching for weather and places data</li>
+            <li>Use CDN for static assets</li>
+            <li>Lazy load React components</li>
+            <li>Implement pagination for large datasets</li>
+            <li>Optimize database queries with indexes</li>
+            <li>Use service workers for offline capability</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Challenges & Solutions Questions</h2>
+    
+    <div class="question">Q31: What was your biggest technical challenge?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Integrating multiple external APIs and ensuring consistent AI responses.</p>
+        
+        <p><strong>Solution:</strong></p>
+        <ul>
+            <li>Implemented robust error handling and fallback mechanisms</li>
+            <li>Created structured prompts for AI to return valid JSON</li>
+            <li>Added JSON validation and parsing logic</li>
+            <li>Built retry mechanisms for failed API calls</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q32: How did you ensure AI response consistency?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Several approaches:</p>
+        <ul>
+            <li><strong>Structured prompts:</strong> Clear instructions with examples</li>
+            <li><strong>JSON schema:</strong> Defined expected response format</li>
+            <li><strong>Validation:</strong> Parse and validate AI responses</li>
+            <li><strong>Fallback:</strong> Use alternative AI if primary fails</li>
+            <li><strong>Testing:</strong> Tested with various inputs</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q33: How did you handle real-time data synchronization?</div>
+    <div class="answer">
+        <p><strong>A:</strong> We use:</p>
+        <ul>
+            <li><strong>Asynchronous processing:</strong> Parallel API calls where possible</li>
+            <li><strong>Promise.all:</strong> Fetch multiple data sources simultaneously</li>
+            <li><strong>Error boundaries:</strong> Graceful degradation if one API fails</li>
+            <li><strong>Loading states:</strong> Show users progress during data fetching</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Testing & Deployment Questions</h2>
+    
+    <div class="question">Q34: How do you test your application?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Multiple testing approaches:</p>
+        <ul>
+            <li><strong>Manual testing:</strong> Test all features and user flows</li>
+            <li><strong>API testing:</strong> Use Postman/Thunder Client for endpoints</li>
+            <li><strong>Browser testing:</strong> Test on Chrome, Firefox, Safari</li>
+            <li><strong>Responsive testing:</strong> Test on different screen sizes</li>
+            <li><strong>Error testing:</strong> Test error scenarios and edge cases</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q35: How would you deploy this application?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Deployment strategy:</p>
+        <ul>
+            <li><strong>Frontend:</strong> Deploy to Vercel or Netlify</li>
+            <li><strong>Backend:</strong> Deploy to Heroku, Railway, or AWS</li>
+            <li><strong>Database:</strong> MongoDB Atlas (already cloud-hosted)</li>
+            <li><strong>Environment variables:</strong> Set in hosting platform</li>
+            <li><strong>CI/CD:</strong> GitHub Actions for automated deployment (future)</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q36: How do you monitor your application in production?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Monitoring approaches (future enhancements):</p>
+        <ul>
+            <li><strong>Error tracking:</strong> Sentry for error monitoring</li>
+            <li><strong>Analytics:</strong> Google Analytics for user behavior</li>
+            <li><strong>Logging:</strong> Winston or Morgan for server logs</li>
+            <li><strong>Uptime monitoring:</strong> UptimeRobot or Pingdom</li>
+            <li><strong>Performance:</strong> New Relic or DataDog</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Future Enhancements Questions</h2>
+    
+    <div class="question">Q37: What features would you add next?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Short-term enhancements:</p>
+        <ul>
+            <li>Flight booking integration</li>
+            <li>Interactive map visualization (Google Maps)</li>
+            <li>Mobile app (React Native)</li>
+            <li>Multi-language support</li>
+            <li>Save and share itineraries</li>
+        </ul>
+        
+        <p>Long-term enhancements:</p>
+        <ul>
+            <li>Social features (share trips, reviews)</li>
+            <li>Photo integration from destinations</li>
+            <li>Machine learning for better recommendations</li>
+            <li>Direct hotel partnerships</li>
+            <li>Analytics dashboard</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q38: How would you improve the AI recommendations?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Several improvements:</p>
+        <ul>
+            <li><strong>User feedback loop:</strong> Learn from user ratings</li>
+            <li><strong>Collaborative filtering:</strong> Recommend based on similar users</li>
+            <li><strong>Historical data:</strong> Use past itineraries to improve suggestions</li>
+            <li><strong>Context awareness:</strong> Consider season, events, holidays</li>
+            <li><strong>Personalization:</strong> Build user preference profiles over time</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Business & Impact Questions</h2>
+    
+    <div class="question">Q39: What is the business model for WanderHub?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Potential revenue streams:</p>
+        <ul>
+            <li><strong>Commission:</strong> Earn from hotel and transport bookings</li>
+            <li><strong>Premium features:</strong> Advanced AI, unlimited itineraries</li>
+            <li><strong>Partnerships:</strong> Affiliate marketing with travel companies</li>
+            <li><strong>Advertising:</strong> Sponsored attractions and restaurants</li>
+            <li><strong>API access:</strong> Sell API to other travel platforms</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q40: What impact does WanderHub have?</div>
+    <div class="answer">
+        <p><strong>For Travelers:</strong></p>
+        <ul>
+            <li>90% reduction in planning time</li>
+            <li>Personalized, data-driven recommendations</li>
+            <li>Confidence in travel decisions</li>
+            <li>All-in-one convenience</li>
+        </ul>
+        
+        <p><strong>For Industry:</strong></p>
+        <ul>
+            <li>AI-driven innovation in travel</li>
+            <li>Automated planning reduces manual effort</li>
+            <li>Integration creates unified ecosystem</li>
+            <li>Scalable cloud infrastructure</li>
+        </ul>
+    </div>
+    
+    <div class="section-divider"></div>
+    
+    <h2>Project Management Questions</h2>
+    
+    <div class="question">Q41: How long did it take to build WanderHub?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Development timeline:</p>
+        <ul>
+            <li>Planning and design: 1 week</li>
+            <li>Backend development: 2 weeks</li>
+            <li>Frontend development: 2 weeks</li>
+            <li>API integration: 1 week</li>
+            <li>Testing and refinement: 1 week</li>
+            <li><strong>Total: Approximately 6-7 weeks</strong></li>
+        </ul>
+    </div>
+    
+    <div class="question">Q42: What tools did you use for development?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Development tools:</p>
+        <ul>
+            <li><strong>IDE:</strong> VS Code</li>
+            <li><strong>Version control:</strong> Git and GitHub</li>
+            <li><strong>API testing:</strong> Postman / Thunder Client</li>
+            <li><strong>Package manager:</strong> npm</li>
+            <li><strong>Development:</strong> Nodemon, Concurrently</li>
+            <li><strong>Design:</strong> Figma (for mockups)</li>
+        </ul>
+    </div>
+    
+    <div class="question">Q43: How did you manage the project?</div>
+    <div class="answer">
+        <p><strong>A:</strong> Project management approach:</p>
+        <ul>
+            <li><strong>Agile methodology:</strong> Iterative development</li>
+            <li><strong>Feature-based development:</strong> Build one feature at a time</li>
+            <li><strong>Version control:</strong> Git branches for features</li>
+            <li><strong>Documentation:</strong> README, code comments</li>
+            <li><strong>Testing:</strong> Test after each feature</li>
+        </ul>
+    </div>
+    
+    <div class="footer">
+        <p><strong>WanderHub - AI-Powered Travel Planning Platform</strong></p>
+        <p>Total Questions: 43 | Comprehensive Q&A Guide</p>
+        <p>© 2025 WanderHub Project</p>
+    </div>
+    
+    <script>
+        // Auto-print dialog on page load (optional)
+        // window.onload = function() {
+        //     setTimeout(() => window.print(), 500);
+        // }
+    </script>
+</body>
+</html>
